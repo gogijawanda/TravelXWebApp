@@ -1,0 +1,150 @@
+{"kind":"deck","id":"pr/jtx0q8","name":"Deck"}
+{"kind":"layout","layoutId":"0a14d48b-0d1c-4cf0-93e8-4c476c01bbf6","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"a2c73420-7b13-4534-985e-2525f262a4c2","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/2nwh4g","slide":1,"title":"TRAVELX","textShapes":5}
+{"kind":"shape","id":"sh/wzidwfyh","slide":1,"bbox":[72,74,170,5]}
+{"kind":"textbox","id":"sh/by9w3ahw","slide":1,"text":"TRAVELX","textPreview":"TRAVELX","textChars":7,"textLines":1,"bbox":[72,150,800,75]}
+{"kind":"textbox","id":"sh/axgvu5gb","slide":1,"text":"Web-Based Travel Accommodation\nDiscovery and Booking System","textPreview":"Web-Based Travel Accommodation | Discovery and Booking System","textChars":59,"textLines":2,"bbox":[72,238,720,92]}
+{"kind":"shape","id":"sh/9w7e10z6","slide":1,"bbox":[820,160,330,300]}
+{"kind":"textbox","id":"sh/ovydsvyl","slide":1,"text":"A simple platform to\nsearch stays, view details\nand make reservations.","textPreview":"A simple platform to | search stays, view details | and make reservations.","textChars":70,"textLines":3,"bbox":[855,225,260,155]}
+{"kind":"textbox","id":"sh/nupwzqh0","slide":1,"text":"Java Servlets | JSP | JDBC | MySQL\nApache Tomcat 11","textPreview":"Java Servlets | JSP | JDBC | MySQL | Apache Tomcat 11","textChars":51,"textLines":2,"bbox":[72,515,740,38]}
+{"kind":"textbox","id":"sh/mtgvqlgf","slide":1,"text":"College Project Presentation","textPreview":"College Project Presentation","textChars":28,"textLines":1,"bbox":[72,590,500,28]}
+{"kind":"notes","id":"nt/2nwh4g","slide":1,"text":""}
+{"kind":"slide","id":"sl/g94jrf","slide":2,"title":"THE PROBLEM","textShapes":8}
+{"kind":"shape","id":"sh/gfa5gbuh","slide":2,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/fehon6tc","slide":2,"text":"THE PROBLEM","textPreview":"THE PROBLEM","textChars":11,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/ed8ne1cr","slide":2,"text":"Why TravelX was built","textPreview":"Why TravelX was built","textChars":21,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/p4j6tgbe","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"textbox","id":"sh/o3a5kbat","slide":2,"text":"Finding a suitable stay should not require checking different sources for location, price and capacity.","textPreview":"Finding a suitable stay should not require checking different sources for location, price and capacity.","textChars":103,"textLines":1,"bbox":[72,190,870,68]}
+{"kind":"shape","id":"sh/321orqt8","slide":2,"bbox":[72,308,1136,1]}
+{"kind":"shape","id":"sh/21snilcn","slide":2,"bbox":[95,365,290,120]}
+{"kind":"textbox","id":"sh/d836x0ba","slide":2,"text":"Location\ncomparison","textPreview":"Location | comparison","textChars":19,"textLines":2,"bbox":[113,373,254,104]}
+{"kind":"shape","id":"sh/c7upovap","slide":2,"bbox":[495,365,290,120]}
+{"kind":"textbox","id":"sh/6lwnapwv","slide":2,"text":"Price and guest\ncapacity details","textPreview":"Price and guest | capacity details","textChars":32,"textLines":2,"bbox":[513,373,254,104]}
+{"kind":"shape","id":"sh/7m5o3uxg","slide":2,"bbox":[895,365,290,120]}
+{"kind":"textbox","id":"sh/sne5cze1","slide":2,"text":"Simple booking\nrecord","textPreview":"Simple booking | record","textChars":21,"textLines":2,"bbox":[913,373,254,104]}
+{"kind":"textbox","id":"sh/ton654f6","slide":2,"text":"TravelX brings these basic decisions into one web application.","textPreview":"TravelX brings these basic decisions into one web application.","textChars":62,"textLines":1,"bbox":[72,570,880,34]}
+{"kind":"notes","id":"nt/g94jrf","slide":2,"text":""}
+{"kind":"slide","id":"sl/37utaz","slide":3,"title":"PROJECT OBJECTIVES","textShapes":13}
+{"kind":"shape","id":"sh/y5crul4v","slide":3,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/l8nap03m","slide":3,"text":"PROJECT OBJECTIVES","textPreview":"PROJECT OBJECTIVES","textChars":18,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/k7etwvm1","slide":3,"text":"What the application allows users to do","textPreview":"What the application allows users to do","textChars":39,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/bilsj6lk","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"textbox","id":"sh/ahcrq14z","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[84,205,22,34]}
+{"kind":"textbox","id":"sh/x43alg3a","slide":3,"text":"Browse featured stays and explore all available properties.","textPreview":"Browse featured stays and explore all available properties.","textChars":59,"textLines":1,"bbox":[114,205,1050,42]}
+{"kind":"textbox","id":"sh/wju9sbmp","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[84,267,22,34]}
+{"kind":"textbox","id":"sh/vepsvalo","slide":3,"text":"Search by city, number of guests and maximum price per night.","textPreview":"Search by city, number of guests and maximum price per night.","textChars":61,"textLines":1,"bbox":[114,267,1050,42]}
+{"kind":"textbox","id":"sh/udwb2543","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[84,329,22,34]}
+{"kind":"textbox","id":"sh/4be5s76t","slide":3,"text":"Log in, reserve a stay and review or cancel bookings.","textPreview":"Log in, reserve a stay and review or cancel bookings.","textChars":53,"textLines":1,"bbox":[114,329,1050,42]}
+{"kind":"textbox","id":"sh/5cnm1sne","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[84,391,22,34]}
+{"kind":"textbox","id":"sh/i9wnqxo3","slide":3,"text":"Add and manage personal property listings.","textPreview":"Add and manage personal property listings.","textChars":42,"textLines":1,"bbox":[114,391,1050,42]}
+{"kind":"textbox","id":"sh/ja54z25o","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[84,453,22,34]}
+{"kind":"textbox","id":"sh/w7ulon6x","slide":3,"text":"Store all data safely in a MySQL database.","textPreview":"Store all data safely in a MySQL database.","textChars":42,"textLines":1,"bbox":[114,453,1050,42]}
+{"kind":"notes","id":"nt/37utaz","slide":3,"text":""}
+{"kind":"slide","id":"sl/w93cl4","slide":4,"title":"TECHNOLOGY STACK","textShapes":15}
+{"kind":"shape","id":"sh/47e1kze1","slide":4,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/j650ruxg","slide":4,"text":"TECHNOLOGY STACK","textPreview":"TECHNOLOGY STACK","textChars":16,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/i5wzipwv","slide":4,"text":"The project uses a standard Java web stack","textPreview":"The project uses a standard Java web stack","textChars":42,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/hknipkfa","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"shape","id":"sh/wjehgfep","slide":4,"bbox":[72,195,340,140]}
+{"kind":"textbox","id":"sh/vil0nux4","slide":4,"text":"Java Servlets","textPreview":"Java Servlets","textChars":13,"textLines":1,"bbox":[92,221,300,32]}
+{"kind":"textbox","id":"sh/uhczepwz","slide":4,"text":"Request handling and validation","textPreview":"Request handling and validation","textChars":31,"textLines":1,"bbox":[92,270,300,36]}
+{"kind":"shape","id":"sh/9g3ilkfe","slide":4,"bbox":[452,195,340,140]}
+{"kind":"textbox","id":"sh/8fuhsfet","slide":4,"text":"JSP","textPreview":"JSP","textChars":3,"textLines":1,"bbox":[472,221,300,32]}
+{"kind":"textbox","id":"sh/ql03ads7","slide":4,"text":"Dynamic web pages","textPreview":"Dynamic web pages","textChars":17,"textLines":1,"bbox":[472,270,300,36]}
+{"kind":"shape","id":"sh/rm94ji9c","slide":4,"bbox":[832,195,340,140]}
+{"kind":"textbox","id":"sh/cnilc3ax","slide":4,"text":"JDBC","textPreview":"JDBC","textChars":4,"textLines":1,"bbox":[852,221,300,32]}
+{"kind":"textbox","id":"sh/dorml8ri","slide":4,"text":"Database connectivity","textPreview":"Database connectivity","textChars":21,"textLines":1,"bbox":[852,270,300,36]}
+{"kind":"shape","id":"sh/2xg36tsv","slide":4,"bbox":[72,385,340,140]}
+{"kind":"textbox","id":"sh/3yp4fy9g","slide":4,"text":"MySQL","textPreview":"MySQL","textChars":5,"textLines":1,"bbox":[92,411,300,32]}
+{"kind":"textbox","id":"sh/4zyl83a1","slide":4,"text":"Users, properties and bookings","textPreview":"Users, properties and bookings","textChars":30,"textLines":1,"bbox":[92,460,300,36]}
+{"kind":"shape","id":"sh/p07mh8rm","slide":4,"bbox":[452,385,340,140]}
+{"kind":"textbox","id":"sh/utg32tsz","slide":4,"text":"Tomcat 11","textPreview":"Tomcat 11","textChars":9,"textLines":1,"bbox":[472,411,300,32]}
+{"kind":"textbox","id":"sh/fupkbytk","slide":4,"text":"Application server","textPreview":"Application server","textChars":18,"textLines":1,"bbox":[472,460,300,36]}
+{"kind":"shape","id":"sh/jyl03upc","slide":4,"bbox":[832,385,340,140]}
+{"kind":"textbox","id":"sh/ixcjap8r","slide":4,"text":"Eclipse","textPreview":"Eclipse","textChars":7,"textLines":1,"bbox":[852,411,300,32]}
+{"kind":"textbox","id":"sh/503i5k72","slide":4,"text":"Development environment","textPreview":"Development environment","textChars":23,"textLines":1,"bbox":[852,460,300,36]}
+{"kind":"notes","id":"nt/w93cl4","slide":4,"text":""}
+{"kind":"slide","id":"sl/3edfpk","slide":5,"title":"HOW TRAVELX WORKS","textShapes":16}
+{"kind":"shape","id":"sh/radofetw","slide":5,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/cbmp8jah","slide":5,"text":"HOW TRAVELX WORKS","textPreview":"HOW TRAVELX WORKS","textChars":17,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/dcfqhob2","slide":5,"text":"A user can complete a booking in a clear flow","textPreview":"A user can complete a booking in a clear flow","textChars":45,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/edo7atsn","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"shape","id":"sh/zex8jyt8","slide":5,"bbox":[207,355,55,2]}
+{"kind":"shape","id":"sh/0f6pcjad","slide":5,"bbox":[72,290,145,130]}
+{"kind":"textbox","id":"sh/1gfqloby","slide":5,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[127,305,35,28]}
+{"kind":"textbox","id":"sh/m1o7etsj","slide":5,"text":"Explore stays","textPreview":"Explore stays","textChars":13,"textLines":1,"bbox":[84,347,121,55]}
+{"kind":"shape","id":"sh/n2x8nyt4","slide":5,"bbox":[397,355,55,2]}
+{"kind":"shape","id":"sh/v65s7uxc","slide":5,"bbox":[262,290,145,130]}
+{"kind":"textbox","id":"sh/u5wbe9g7","slide":5,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[317,305,35,28]}
+{"kind":"textbox","id":"sh/h87a94fi","slide":5,"text":"Select property","textPreview":"Select property","textChars":15,"textLines":1,"bbox":[274,347,121,55]}
+{"kind":"shape","id":"sh/w7etgzyx","slide":5,"bbox":[587,355,55,2]}
+{"kind":"shape","id":"sh/725s3uxg","slide":5,"bbox":[452,290,145,130]}
+{"kind":"textbox","id":"sh/m1wrapgv","slide":5,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[507,305,35,28]}
+{"kind":"textbox","id":"sh/94na54fm","slide":5,"text":"Log in","textPreview":"Log in","textChars":6,"textLines":1,"bbox":[464,347,121,55]}
+{"kind":"shape","id":"sh/83e9czy1","slide":5,"bbox":[777,355,55,2]}
+{"kind":"shape","id":"sh/rypsfexk","slide":5,"bbox":[642,290,145,130]}
+{"kind":"textbox","id":"sh/6xgbmtwf","slide":5,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[697,305,35,28]}
+{"kind":"textbox","id":"sh/254nuhkj","slide":5,"text":"Choose dates\nand guests","textPreview":"Choose dates | and guests","textChars":23,"textLines":2,"bbox":[654,347,121,55]}
+{"kind":"shape","id":"sh/n6d43ml4","slide":5,"bbox":[967,355,55,2]}
+{"kind":"shape","id":"sh/o7m5wr2p","slide":5,"bbox":[832,290,145,130]}
+{"kind":"textbox","id":"sh/p8vm5w3a","slide":5,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[887,305,35,28]}
+{"kind":"textbox","id":"sh/a94ny1kv","slide":5,"text":"Confirm booking","textPreview":"Confirm booking","textChars":15,"textLines":1,"bbox":[844,347,121,55]}
+{"kind":"shape","id":"sh/bad47mlg","slide":5,"bbox":[1022,290,145,130]}
+{"kind":"textbox","id":"sh/cvm50r2l","slide":5,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1077,305,35,28]}
+{"kind":"textbox","id":"sh/xwfm9w36","slide":5,"text":"View booking","textPreview":"View booking","textChars":12,"textLines":1,"bbox":[1034,347,121,55]}
+{"kind":"textbox","id":"sh/qdk3mx4b","slide":5,"text":"The booking servlet validates dates and guest capacity before saving the reservation in MySQL.","textPreview":"The booking servlet validates dates and guest capacity before saving the reservation in MySQL.","textChars":94,"textLines":1,"bbox":[72,525,1100,40]}
+{"kind":"notes","id":"nt/3edfpk","slide":5,"text":""}
+{"kind":"slide","id":"sl/mfx9op","slide":6,"title":"MAIN MODULES","textShapes":13}
+{"kind":"shape","id":"sh/juxoradg","slide":6,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/kv650fu1","slide":6,"text":"MAIN MODULES","textPreview":"MAIN MODULES","textChars":12,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/5wz6tkv6","slide":6,"text":"Each module has a clear responsibility","textPreview":"Each module has a clear responsibility","textChars":38,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/6x8n2pcr","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"textbox","id":"sh/7yhovadc","slide":6,"text":"Authentication","textPreview":"Authentication","textChars":14,"textLines":1,"bbox":[85,180,210,34]}
+{"kind":"textbox","id":"sh/szqp4fux","slide":6,"text":"Registration, login, logout and session protection.","textPreview":"Registration, login, logout and session protection.","textChars":51,"textLines":1,"bbox":[330,180,800,36]}
+{"kind":"shape","id":"sh/t0z6xkbi","slide":6,"bbox":[72,236,1050,1]}
+{"kind":"textbox","id":"sh/m14nqlcn","slide":6,"text":"Properties","textPreview":"Properties","textChars":10,"textLines":1,"bbox":[85,266,210,34]}
+{"kind":"textbox","id":"sh/n2dojqd8","slide":6,"text":"Featured stays, details, add and delete listings.","textPreview":"Featured stays, details, add and delete listings.","textChars":49,"textLines":1,"bbox":[330,266,800,36]}
+{"kind":"shape","id":"sh/f6t4zmlw","slide":6,"bbox":[72,322,1050,1]}
+{"kind":"textbox","id":"sh/e5k3qh4b","slide":6,"text":"Search","textPreview":"Search","textChars":6,"textLines":1,"bbox":[85,352,210,34]}
+{"kind":"textbox","id":"sh/18vm1w32","slide":6,"text":"Filter stays by city, guests and price.","textPreview":"Filter stays by city, guests and price.","textChars":39,"textLines":1,"bbox":[330,352,800,36]}
+{"kind":"shape","id":"sh/072lsrmh","slide":6,"bbox":[72,408,1050,1]}
+{"kind":"textbox","id":"sh/rit4v2l0","slide":6,"text":"Booking","textPreview":"Booking","textChars":7,"textLines":1,"bbox":[85,438,210,34]}
+{"kind":"textbox","id":"sh/qhk3mh4f","slide":6,"text":"Reservation, validation, history and cancellation.","textPreview":"Reservation, validation, history and cancellation.","textChars":50,"textLines":1,"bbox":[330,438,800,36]}
+{"kind":"shape","id":"sh/d4bmxc3q","slide":6,"bbox":[72,494,1050,1]}
+{"kind":"textbox","id":"sh/s32lo7m5","slide":6,"text":"Database","textPreview":"Database","textChars":8,"textLines":1,"bbox":[85,524,210,34]}
+{"kind":"textbox","id":"sh/je94r25o","slide":6,"text":"DAO classes execute JDBC queries and updates.","textPreview":"DAO classes execute JDBC queries and updates.","textChars":45,"textLines":1,"bbox":[330,524,800,36]}
+{"kind":"shape","id":"sh/id03ix43","slide":6,"bbox":[72,580,1050,1]}
+{"kind":"notes","id":"nt/mfx9op","slide":6,"text":""}
+{"kind":"slide","id":"sl/r5wk9c","slide":7,"title":"DATABASE DESIGN","textShapes":10}
+{"kind":"shape","id":"sh/bmlsfip8","slide":7,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/cnu9on6t","slide":7,"text":"DATABASE DESIGN","textPreview":"DATABASE DESIGN","textChars":15,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/do3ahs7e","slide":7,"text":"MySQL keeps the core application records connected","textPreview":"MySQL keeps the core application records connected","textChars":50,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/ypcrqxoz","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"textbox","id":"sh/zq5sji5k","slide":7,"text":"users","textPreview":"users","textChars":5,"textLines":1,"bbox":[115,250,220,42]}
+{"kind":"textbox","id":"sh/0retsn6p","slide":7,"text":"properties","textPreview":"properties","textChars":10,"textLines":1,"bbox":[530,250,220,42]}
+{"kind":"textbox","id":"sh/lsnalsna","slide":7,"text":"bookings","textPreview":"bookings","textChars":8,"textLines":1,"bbox":[940,250,220,42]}
+{"kind":"shape","id":"sh/etsretof","slide":7,"bbox":[115,305,220,145]}
+{"kind":"shape","id":"sh/fu1s7yp0","slide":7,"bbox":[530,305,220,145]}
+{"kind":"shape","id":"sh/b6t472hk","slide":7,"bbox":[940,305,220,145]}
+{"kind":"textbox","id":"sh/a50nexgz","slide":7,"text":"Account details\nname, email, password","textPreview":"Account details | name, email, password","textChars":37,"textLines":2,"bbox":[130,337,190,75]}
+{"kind":"textbox","id":"sh/xsb69czq","slide":7,"text":"Stay details\nhost, city, price, capacity","textPreview":"Stay details | host, city, price, capacity","textChars":40,"textLines":2,"bbox":[545,337,190,75]}
+{"kind":"textbox","id":"sh/cr25g7y5","slide":7,"text":"Reservation details\ndates, guests, total, status","textPreview":"Reservation details | dates, guests, total, status","textChars":48,"textLines":2,"bbox":[955,337,190,75]}
+{"kind":"textbox","id":"sh/32943ih8","slide":7,"text":"A property belongs to a host. A booking connects one guest with one property.","textPreview":"A property belongs to a host. A booking connects one guest with one property.","textChars":77,"textLines":1,"bbox":[150,535,980,42]}
+{"kind":"notes","id":"nt/r5wk9c","slide":7,"text":""}
+{"kind":"slide","id":"sl/invyf0","slide":8,"title":"RESULTS AND FUTURE SCOPE","textShapes":13}
+{"kind":"shape","id":"sh/ydozel4b","slide":8,"bbox":[64,54,1152,3]}
+{"kind":"textbox","id":"sh/lgfipg32","slide":8,"text":"RESULTS AND FUTURE SCOPE","textPreview":"RESULTS AND FUTURE SCOPE","textChars":24,"textLines":1,"bbox":[72,68,700,22]}
+{"kind":"textbox","id":"sh/kf6hgvmh","slide":8,"text":"TravelX demonstrates a complete booking workflow","textPreview":"TravelX demonstrates a complete booking workflow","textChars":48,"textLines":1,"bbox":[72,105,1130,58]}
+{"kind":"textbox","id":"sh/7ix0rqls","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,655,48,22]}
+{"kind":"textbox","id":"sh/mhozil4n","slide":8,"text":"Current result","textPreview":"Current result","textChars":14,"textLines":1,"bbox":[72,190,300,32]}
+{"kind":"textbox","id":"sh/94zit03y","slide":8,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[90,240,22,34]}
+{"kind":"textbox","id":"sh/8jqhkvmd","slide":8,"text":"Browse, Explore, Search, Reserve and Cancel flows are working.","textPreview":"Browse, Explore, Search, Reserve and Cancel flows are working.","textChars":62,"textLines":1,"bbox":[120,240,1010,42]}
+{"kind":"textbox","id":"sh/v6h0val4","slide":8,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[90,302,22,34]}
+{"kind":"textbox","id":"sh/u58jm54j","slide":8,"text":"The project runs on Tomcat 11 with MySQL database connectivity.","textPreview":"The project runs on Tomcat 11 with MySQL database connectivity.","textChars":63,"textLines":1,"bbox":[120,302,1010,42]}
+{"kind":"textbox","id":"sh/kzyxcjih","slide":8,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[90,364,22,34]}
+{"kind":"textbox","id":"sh/507el4j2","slide":8,"text":"Payment is a mock status only, which is suitable for this college project.","textPreview":"Payment is a mock status only, which is suitable for this college project.","textChars":74,"textLines":1,"bbox":[120,364,1010,42]}
+{"kind":"textbox","id":"sh/ixwva90b","slide":8,"text":"Possible next improvements","textPreview":"Possible next improvements","textChars":26,"textLines":1,"bbox":[72,465,400,32]}
+{"kind":"textbox","id":"sh/jypwje1w","slide":8,"text":"Real payment gateway  |  Availability calendar  |  Reviews and ratings  |  Stronger password security","textPreview":"Real payment gateway  |  Availability calendar  |  Reviews and ratings  |  Stronger password security","textChars":101,"textLines":1,"bbox":[90,520,1070,40]}
+{"kind":"textbox","id":"sh/s3yxgjid","slide":8,"text":"Thank you","textPreview":"Thank you","textChars":9,"textLines":1,"bbox":[72,625,500,35]}
+{"kind":"notes","id":"nt/invyf0","slide":8,"text":""}
